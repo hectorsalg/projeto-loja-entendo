@@ -1,0 +1,96 @@
+body {
+    font-family: 'Roboto', sans-serif;
+}
+
+.navbar {
+    background-color: #ed6464;
+}
+
+.container h1,
+.container a {
+    font-family: 'Roboto', sans-serif;
+    color: #fff !important;
+}
+
+.nav-link.active {
+    background-color: #b84d4d !important;
+}
+
+.nav-link:hover,
+.nav-link.active:hover {
+    background-color: #fff !important;
+    color: #ed6464 !important;
+}
+
+.navbar-toggler-icon {
+    color: #fff !important;
+}
+
+.navbar-toggler {
+    background-color: #b84d4d;
+}
+
+#sobre {
+    background-color: #fcbfbf;
+}
+
+#eventos {
+    background-color: #fcebeb;
+}
+
+.carousel-item img {
+    height: 70vh;
+    object-fit: cover;
+}
+
+.col-12 img {
+    height: 200px;
+    object-fit: contain;
+}
+
+.section-title {
+    font-family: "Libertinus Serif", serif;
+    font-weight: 700;
+}
+
+.section-title span {
+    color: #ed6464;
+}
+
+.btn-primary {
+    background-color: #ed6464;
+    border-color: #ed6464;
+}
+
+.btn-primary:hover {
+    background-color: #b84d4d;
+    border-color: #b84d4d;
+}
+
+.nav-produtos .nav-link.active, #contato button{
+    background-color: #ed6464 !important;
+    color: #fff;
+}
+
+.nav-produtos .nav-link {
+    color: #ed6464;
+}
+
+.nav-produtos .nav-link:hover {
+    background-color: #ed6464 !important;
+    color: #fff !important;
+}
+
+.nav-produtos .nav-link.active:hover, #contato button:hover{
+    background-color: #b84d4d !important;
+    color: #fff !important;
+}
+
+.social-links li {
+    list-style: none;
+    display: inline;
+}
+
+.text-colored {
+    color: #ed6464;
+}
